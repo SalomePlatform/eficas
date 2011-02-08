@@ -75,6 +75,8 @@ class MyEficas( qtEficas.Appli ):
                 print "noversion"
             session.parse( eficasArg )
                         
+        self.editor = getStudyEditor()    # Editeur de l'arbre d'etude
+
         qtEficas.Appli.__init__( self,code=code,salome=1,parent=parent)
         
         #--------------- specialisation EFICAS dans SALOME  -------------------                
@@ -82,8 +84,6 @@ class MyEficas( qtEficas.Appli ):
         self.salome = True      #active les parties de code specifique dans Salome( pour le logiciel Eficas )
         self.module = module    #indique sous quel module dans l'arbre d'etude ajouter le JDC.
         self.componentName = componentName
-        self.editor = getStudyEditor()    # Editeur de l'arbre d'etude
-
         
         # donnee pour la creation de groupe de maille
         self.mainShapeNames   = {} #dictionnaire pour gerer les multiples fichiers possibles ouverts par 

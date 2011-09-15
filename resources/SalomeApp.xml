@@ -1,9 +1,10 @@
 <document>
   <section name="EFICAS">
     <!-- Major module parameters -->
-    <parameter name="name"    value="Eficas"/>
-    <parameter name="icon"    value="eficas.png"/>
-    <parameter name="library" value="SalomePyQtGUI"/>
+    <parameter name="name"           value="Eficas"/>
+    <parameter name="icon"           value="eficas.png"/>
+    <parameter name="library"        value="SalomePyQtGUI"/>
+    <parameter name="EFICAS_VERSION" value="6.3.1"/>
   </section>
   <section name="resources">
     <!-- Module resources -->

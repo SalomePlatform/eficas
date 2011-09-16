@@ -1,13 +1,13 @@
 <document>
   <section name="EFICAS">
     <!-- Major module parameters -->
-    <parameter name="name"           value="Eficas"/>
-    <parameter name="icon"           value="eficas.png"/>
-    <parameter name="library"        value="SalomePyQtGUI"/>
-    <parameter name="EFICAS_VERSION" value="6.3.1"/>
+    <parameter name="name"    value="Eficas"/>
+    <parameter name="icon"    value="eficas.png"/>
+    <parameter name="library" value="SalomePyQtGUI"/>
+    <parameter name="version" value="6.3.1"/>
   </section>
   <section name="resources">
     <!-- Module resources -->
-    <parameter name="EFICAS" value="${EFICAS_ROOT_DIR}/share/salome/resources/eficas"/>
+    <parameter name="EFICAS" value="%EFICAS_ROOT_DIR%/share/salome/resources/eficas"/>
   </section>
 </document>

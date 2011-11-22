@@ -46,7 +46,7 @@ class MyEficas( qtEficas.Appli ):
     b)la visualisation d'elements geometrique dans le coposant GEOM de SALOME par selection dans EFICAS
     """
     def __init__( self, parent, code = "ASTER", fichier = None, module = "EFICAS",
-                  version = None, componentName = "Eficas"):
+                  version = None, componentName = "Eficas",multi=False):
         """
         Constructeur.
         @type   parent: 
@@ -77,7 +77,7 @@ class MyEficas( qtEficas.Appli ):
                         
         self.editor = getStudyEditor()    # Editeur de l'arbre d'etude
 
-        qtEficas.Appli.__init__( self,code=code,salome=1,parent=parent)
+        qtEficas.Appli.__init__( self,code=code,salome=1,parent=parent,multi=multi)
         
         #--------------- specialisation EFICAS dans SALOME  -------------------                
         self.parent = parent        
@@ -544,7 +544,7 @@ class MyEficas( qtEficas.Appli ):
 #-------------------------------------------------------------------------------------------------------        
 #           Point d'entree lancement EFICAS
 #
-def runEficas( code="ASTER", fichier=None, module = "EFICAS", version=None, componentName = "Eficas"):
+def runEficas( code=None, fichier=None, module = "EFICAS", version=None, componentName = "Eficas",multi=False):
     logger.debug(10*'#'+":runEficas: START")
     #global appli    
     logger.debug(10*'#'+":runEficas: code="+str(code))
@@ -554,7 +554,7 @@ def runEficas( code="ASTER", fichier=None, module = "EFICAS", version=None, comp
 
     #if not appli: #une seul instance possible!        
     appli = MyEficas( SalomePyQt.SalomePyQt().getDesktop(), code = code, fichier = fichier,
-                       module = module, version = version, componentName = componentName )
+                       module = module, version = version, componentName = componentName,multi=multi )
     #if not appli: #une seul instance possible!        
     #    appli = MyEficas( SalomePyQt.SalomePyQt().getDesktop(), code = code, fichier = fichier,
     #                      module = module, componentName = componentName, version=version )

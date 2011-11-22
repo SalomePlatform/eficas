@@ -45,6 +45,7 @@ class GUIcontext:
     MAP_ID         = 943
     OT_STUDY_ID    = 944
     OT_WRAPPER_ID  = 945
+    MULTICATALOG_ID = 946
 
     # constructor
     def __init__(self):
@@ -53,6 +54,10 @@ class GUIcontext:
                                      sgPyQt.defaultMenuGroup())
         # create toolbar
         self.tid = sgPyQt.createTool("Eficas")
+
+        a = sgPyQt.createAction(GUIcontext.MULTICATALOG_ID, "Eficas MultiCatalogue","Lancer Eficas" , "Lancer Eficas",  "eficas.png")
+        sgPyQt.createMenu(a, self.mid)
+        sgPyQt.createTool(a, self.tid)
 
         # create actions conditionally and fill menu and toolbar with actions
         self.addActionConditionally("Aster/prefs.py", GUIcontext.ASTER_ID,
@@ -180,6 +185,10 @@ def activeStudyChanged(ID):
 def runEficas():
    print "-------------------------EFICASGUI::runEficas-------------------------"
    import eficasSalome
+   eficasSalome.runEficas(multi=True)
+   
+def runEficaspourAster():
+   import eficasSalome
    eficasSalome.runEficas( "ASTER" )
    
    
@@ -239,11 +248,12 @@ def runEficasFichier(version=None):
 # Partie applicative
 
 dict_command={
-                GUIcontext.ASTER_ID      : runEficas,
+                GUIcontext.ASTER_ID      : runEficaspourAster,
                 GUIcontext.OM_ID         : runEficaspourOM,
                 GUIcontext.MAP_ID        : runEficaspourMap,
                 GUIcontext.OT_STUDY_ID   : runEficaspourOpenturnsStudy,
                 GUIcontext.OT_WRAPPER_ID : runEficaspourOpenturnsWrapper,
+                GUIcontext.MULTICATALOG_ID : runEficas,
 
                 9041:runEficasFichier,
              }

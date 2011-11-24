@@ -152,8 +152,22 @@ echo Summary
 echo ---------------------------------------------
 echo
 
+echo
+echo ---------------------------------------------
+echo Testing Sphinx
+echo ---------------------------------------------
+echo
+
+CHECK_SPHINX
+
+echo
+echo ---------------------------------------------
+echo Summary
+echo ---------------------------------------------
+echo
+
 echo Configure
-variables="python_ok threads_ok OpenGL_ok qt_ok omniORB_ok Kernel_ok  SalomeGUI_ok"
+variables="python_ok threads_ok OpenGL_ok qt_ok omniORB_ok Kernel_ok SalomeGUI_ok sphinx_ok"
 
 for var in $variables
 do

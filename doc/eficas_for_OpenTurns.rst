@@ -1,3 +1,0 @@
-EFICAS for OpenTurns
-====================
-

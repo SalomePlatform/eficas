@@ -21,8 +21,8 @@ Some identifiers are reserved words :
 * Eficas itself uses identifiers which become reserved words.  for example you can't use the following word, even if it would make some interesting names:
 	- BLOC, EXCLUS, OPER, ASSD,
 	- EVAL, FACT, FORM, JDC,
-	- REGLE, VALIDATOR, EXCLUS,
-	- ETAPE, ENTITITE
+	- REGLE, VALIDATOR, 
+	- ETAPE, ENTITE
 
 Python's way for  assigning values to variables: 
 -------------------------------------------------

@@ -57,7 +57,7 @@ class MyEficas( qtEficas.Appli ):
         @param  fichier: chemin absolu du fichier eficas a ouvrir a das le lancement. optionnel
         """
 
-        dictPathCode={'ASTER':'Aster','OPENTURNS_STUDY':'Openturns_Study',
+        dictPathCode={'ASTER':'Aster','OPENTURNS_STUDY':'Openturns_Study','CARMEL3D':'Carmel3D',
                       'OPENTURNS_WRAPPER':'Openturns_Wrapper','MAP':'MAP','SEP':'Sep'}
         if code in dictPathCode.keys():
             pathCode=dictPathCode[code]
@@ -455,7 +455,7 @@ class MyEficas( qtEficas.Appli ):
                          'OPENTURNS': "FICHIER_EFICAS_OPENTURNS",
                          'OPENTURNS_STUDY': "FICHIER_EFICAS_OPENTURNS_STUDY",
                          'OPENTURNS_WRAPPER': "FICHIER_EFICAS_OPENTURNS_WRAPPER",
-                         'CARMEL3D': "FICHIER_EFICAS_OPENTURNS_WRAPPER",
+                         'CARMEL3D': "FICHIER_EFICAS_CARMEL3D",
                         }
                         
             folderName = {  'ASTER'    :  'AsterFiles',

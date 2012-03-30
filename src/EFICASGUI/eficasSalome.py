@@ -136,12 +136,7 @@ class MyEficas( qtEficas.Appli ):
                 mailSO = self.editor.study.FindObjectID(entry)
                 if mailSO == None : return names, msg
 
-#               on ajoute deja le maillage
-                name=mailSO.GetName()
-                names.append(name)
-                print name
 
-#               on ajoute deja le maillage
                 subIt = self.editor.study.NewChildIterator(mailSO)
                 while subIt.More():
                       subSO = subIt.Value()

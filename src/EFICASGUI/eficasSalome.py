@@ -96,6 +96,10 @@ class MyEficas( qtEficas.Appli ):
         
         
     def closeEvent(self,event):
+        res=self.fileExit()
+        if res==2 : 
+          event.ignore()
+          return
         if hasattr(self,'readercata') :
            del self.readercata
         global appli

@@ -18,15 +18,15 @@
 #
 
 import salomedsgui
-from salome.kernel import salome
+import salome
 
-from salome.kernel import SALOMEDS
+import SALOMEDS
 try:
-    from salome.kernel import SMESH
+    import SMESH
 except ImportError:
     pass
 
-from salome.kernel.salome.kernel.logger import Logger
+from salome.kernel.logger import Logger
 logger = Logger("EficasStudy")
 
 
